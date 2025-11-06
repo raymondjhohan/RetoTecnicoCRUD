@@ -8,7 +8,7 @@ namespace WpfApp.Data
 {
     public class SqlProductRepository : IProductRepository
     {
-        // CHANGE connection string as needed.
+        //.
         private readonly string _connectionString = "Server=.;Database=WpfMedDb;Trusted_Connection=True;";
 
         public IEnumerable<Category> GetCategories()
