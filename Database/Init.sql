@@ -27,7 +27,7 @@ CREATE TABLE dbo.Products (
     ExpirationDate DATE NOT NULL
 );
 
--- Populate sample categories
+-- 
 INSERT INTO dbo.Categories (Name) VALUES ('Analgésicos'), ('Antibióticos'), ('Antiinflamatorios');
 
 GO
